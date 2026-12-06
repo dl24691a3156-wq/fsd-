@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhanush | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #111827;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 25px;
+            background: #1f2937;
+        }
+
+        header h2 {
+            color: #60a5fa;
+        }
+
+        .hero {
+            padding: 70px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #60a5fa;
+        }
+
+        .hero p {
+            color: #ccc;
+            margin: 15px;
+        }
+
+        section {
+            padding: 35px 20px;
+        }
+
+        h2 {
+            color: #60a5fa;
+            margin-bottom: 20px;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skills span {
+            background: #1f2937;
+            padding: 12px 22px;
+            border-radius: 8px;
+        }
+
+        .contact p {
+            margin: 10px;
+        }
+
+        footer {
+            background: #1f2937;
+            padding: 20px;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Dhanush Portfolio</h2>
+    </header>
+
+    <div class="hero">
+        <h1>Hello, I'm <span>Dhanush</span></h1>
+        <h3>Aspiring Web Developer</h3>
+        <p>Welcome to my personal portfolio website!</p>
+    </div>
+
+    <section>
+        <h2>About Me</h2>
+        <p>
+            I am Dhanush, a passionate learner interested
+            in technology, web development and creativity.
+            I love learning new skills and building websites.
+        </p>
+    </section>
+
+    <section>
+        <h2>My Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Creative Thinking</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>My Goal</h2>
+        <p>
+            My goal is to become a professional web developer
+            and create amazing websites.
+        </p>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <p>Name: Dhanush</p>
+        <p>Email: your-email@example.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Dhanush | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
